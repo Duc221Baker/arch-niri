@@ -17,6 +17,4 @@ EOF
 
 sudo systemctl enable --now keyd
 
-sudo keyd reload
-
 echo "Success."
