@@ -6,7 +6,7 @@ set -e
 sudo pacman -S --needed dolphin ark 7zip unrar
 
 # Text Editor & Dev
-sudo pacman -S --needed kate
+sudo pacman -S --needed kate neovim
 yay -S --needed visual-studio-code-bin postman-bin
 
 # Docker
