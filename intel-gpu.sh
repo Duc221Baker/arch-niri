@@ -12,9 +12,4 @@ sudo sed -i '/^#\[multilib\]/,/^#Include = \/etc\/pacman.d\/mirrorlist/ {
 sudo pacman -Syu --noconfirm
 
 # Install graphics and media libraries
-sudo pacman -S --needed --noconfirm \
-    vulkan-intel \
-    lib32-vulkan-intel \
-    intel-media-driver \
-    libva-utils
-
+sudo pacman -S --needed vulkan-intel lib32-vulkan-intel intel-media-driver libva-utils
