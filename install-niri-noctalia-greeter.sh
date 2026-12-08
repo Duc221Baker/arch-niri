@@ -2,7 +2,7 @@
 
 set -e
 
-sudo pacman -S --needed noctalia-greeter niri noctalia kitty xwayland-satellite xdg-desktop-portal-gnome xdg-desktop-portal-gtk pipewire wireplumber qt6-multimedia-ffmpeg pipewire-pulse
+sudo pacman -S --needed noctalia-greeter niri noctalia kitty xwayland-satellite xdg-desktop-portal-gnome xdg-desktop-portal-gtk pipewire wireplumber qt6-multimedia-ffmpeg pipewire-pulse rtkit
 
 # Configure greetd
 sudo mkdir -p /etc/greetd
