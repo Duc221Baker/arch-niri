@@ -28,6 +28,7 @@ sudo EDITOR=nano visudo
 ## Configure system
 sudo pacman -Syu  
 git clone https://github.com/Duc221Baker/arch-niri  
+https://github.com/Duc221Baker/niri-config
 chmod +x ~/arch-niri/*.sh  
 cd arch-niri  
 ./install-yay.sh  
