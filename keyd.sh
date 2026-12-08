@@ -15,6 +15,15 @@ capslock = layer(hyper)
 [hyper:C-A-S-M]
 EOF
 
+sudo mkdir -p /etc/libinput
+
+sudo tee /etc/libinput/local-overrides.quirks > /dev/null << 'EOF'
+[Serial Keyboards]
+MatchUdevType=keyboard
+MatchName=keyd*keyboard
+AttrKeyboardIntegration=internal
+EOF
+
 sudo systemctl enable --now keyd
 
 echo "Success."
