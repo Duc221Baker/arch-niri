@@ -31,6 +31,7 @@ git clone https://github.com/Duc221Baker/arch-niri
 chmod +x ~/arch-niri/*.sh  
 cd arch-niri  
 ./install-yay.sh  
+./keyd.sh  
 ./intel-gpu.sh  
 ./disable-hibernate.sh  
 ./cache-ram.sh  
@@ -40,7 +41,6 @@ sudo reboot
 cd ~/arch-niri  
 ./install-niri-noctalia-greeter.sh  
 cp ~/niri-config/* ~/.config/niri/  
-./setup-pipewire-audio.sh  
 ./install-fonts.sh  
 sudo reboot  
 ## Gnome-keyring
@@ -53,6 +53,7 @@ cd ~/arch-niri
 ./install-cloud-flare-warp.sh  
 ./install-apps.sh  
 ./util.sh  
+./setup-gcr-ssh-agent.sh  
 sudo reboot  
 ## Install apps flatpak
 cd ~/arch-niri  
