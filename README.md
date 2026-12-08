@@ -28,32 +28,32 @@ sudo EDITOR=nano visudo
 ## Configure system
 sudo pacman -Syu  
 git clone https://github.com/Duc221Baker/arch-niri  
-chmod +x ~/arch/*.sh  
-cd arch  
+chmod +x ~/arch-niri/*.sh  
+cd arch-niri  
 ./install-yay.sh  
 ./intel-gpu.sh  
 ./disable-hibernate.sh  
 ./cache-ram.sh  
 ./zram.sh  
 sudo reboot  
-## Install & Configure Noctalia Greeter Umbriel Fonts Audio
-cd ~/arch  
-./install-noctalia-umbriel-greeter.sh  
-cp ~/umbriel-config/* ~/.config/umbriel/  
+## Install & Configure Noctalia Greeter Niri Fonts Audio
+cd ~/arch-niri  
+./install-niri-noctalia-greeter.sh  
+cp ~/niri-config/* ~/.config/niri/  
 ./setup-pipewire-audio.sh  
 ./install-fonts.sh  
 sudo reboot  
 ## Gnome-keyring
-cd ~/arch  
+cd ~/arch-niri  
 ./install-gnome-keyring.sh  
 sudo reboot  
 ## Install & Configure apps
-cd ~/arch  
+cd ~/arch-niri  
 ./xdg-portal.sh  
 ./install-cloud-flare-warp.sh  
 ./install-apps.sh  
 ./util.sh  
 sudo reboot  
 ## Install apps flatpak
-cd ~/arch  
+cd ~/arch-niri  
 ./install-apps-flatpak.sh  
