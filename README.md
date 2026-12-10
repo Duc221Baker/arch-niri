@@ -42,14 +42,12 @@ sudo reboot
 cd ~/arch-niri  
 ./install-niri-noctalia-greeter.sh  
 cp ~/niri-config/* ~/.config/niri/  
-./install-fonts.sh  
-sudo reboot  
-## Gnome-keyring
-cd ~/arch-niri  
 ./install-gnome-keyring.sh  
+./install-fonts.sh  
 sudo reboot  
 ## Install & Configure apps
 cd ~/arch-niri  
+./reduce-journald-io.sh  
 ./xdg-portal.sh  
 ./install-cloud-flare-warp.sh  
 ./install-apps.sh  
