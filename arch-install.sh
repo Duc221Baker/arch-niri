@@ -30,12 +30,14 @@ udevadm settle
 
 echo "=== 3. Format and mount partitions ==="
 mkfs.fat -F 32 "$PART_BOOT"
-mkfs.ext4 "$PART_ROOT"
+mkfs.ext4 -m 0 "$PART_ROOT"
 
-mount "$PART_ROOT" /mnt
+mount -t ext4 "$PART_ROOT" /mnt
 mount --mkdir -o fmask=0077,dmask=0077 "$PART_BOOT" /mnt/boot
 
-echo "=== 4. Install base packages ==="
+echo "=== 4. Pre-configure vconsole & install base packages ==="
+mkdir -p /mnt/etc
+echo "KEYMAP=us" > /mnt/etc/vconsole.conf
 
 pacstrap -K /mnt base linux linux-firmware intel-ucode
 
@@ -46,9 +48,8 @@ echo "=== 6. Configure system ==="
 ROOT_UUID=$(blkid -s UUID -o value "$PART_ROOT")
 
 echo "=== 7. Write system configuration files ==="
-# Configure locale, console keymap, and hostname
+# Configure locale and hostname
 echo "LANG=en_US.UTF-8" > /mnt/etc/locale.conf
-echo "KEYMAP=us" > /mnt/etc/vconsole.conf
 echo "Duc221Baker" > /mnt/etc/hostname
 sed -i 's/#en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' /mnt/etc/locale.gen
 
@@ -67,7 +68,7 @@ title   Arch Linux
 linux   /vmlinuz-linux
 initrd  /intel-ucode.img
 initrd  /initramfs-linux.img
-options root=UUID=${ROOT_UUID} rw
+options root=UUID=${ROOT_UUID} rw rootfstype=ext4
 EOF
 
 echo "=== 8. Apply configuration inside chroot ==="
