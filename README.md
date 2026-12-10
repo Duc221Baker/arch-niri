@@ -41,7 +41,7 @@ sudo reboot
 ## Install & Configure Noctalia Greeter Niri Fonts Audio
 cd ~/arch-niri  
 ./install-niri-noctalia-greeter.sh  
-cp ~/niri-config/* ~/.config/niri/  
+cp ~/niri-config/*.kdl ~/.config/niri/  
 ./install-gnome-keyring.sh  
 ./install-fonts.sh  
 sudo reboot  
