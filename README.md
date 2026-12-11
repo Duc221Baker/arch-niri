@@ -53,6 +53,7 @@ cd ~/arch-niri
 ./install-apps.sh  
 ./util.sh  
 ./setup-gcr-ssh-agent.sh  
+./setup-kde-dolphin.sh  
 sudo reboot  
 ## Install apps flatpak
 cd ~/arch-niri  
