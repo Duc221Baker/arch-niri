@@ -47,7 +47,7 @@ tmpfs   /home/duc/.config/Code/Code\040Cache   tmpfs   noatime,nosuid,nodev,mode
 tmpfs   /home/duc/.cache/thumbnails   tmpfs   noatime,nosuid,nodev,mode=700,uid=1000,gid=1000,size=512M   0 0
 
 # Jetbrains
-tmpfs   /home/duc/.cache/JetBrains   tmpfs   noatime,nosuid,nodev,mode=700,uid=1000,gid=1000,size=4G   0 0
+tmpfs   /home/duc/.cache/JetBrains   tmpfs   noatime,nosuid,nodev,mode=700,uid=1000,gid=1000,size=6G   0 0
 
 # Mesa
 tmpfs   /home/duc/.cache/mesa_shader_cache   tmpfs   noatime,nosuid,nodev,mode=700,uid=1000,gid=1000,size=1G   0 0
